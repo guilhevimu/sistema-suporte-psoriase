@@ -8,6 +8,14 @@ Pesquisa de mestrado de Guilherme Vieira Muniz da Silva no Programa de Pós-Grad
 
 [Dissertação](docs/Dissertacao/) · [Manual do aplicativo](docs/Manual%20APK.pdf) · [Relatório da comparação](resultados_publicos/relatorio_final.html)
 
+## O que se ganha
+
+- **Sem servidor e sem enviar a foto:** a rede roda no próprio aparelho Android.
+- **Tempo de escolha:** a comparação mostra qual rede cabe em cada limite de tempo. A MobileNetV2 usa 41% menos tempo por foto que a EfficientNet-B0, com F1 quase igual.
+- **Ver a diferença:** na [corrida das redes](https://guilhevimu.github.io/portfolio/psoriase/), cada uma leva o tempo real que levou na pesquisa.
+
+Não há estimativa de ganho clínico: sem validação externa, qualquer número seria invenção.
+
 ## Resultado
 
 Média e desvio-padrão de três treinos, em 122 imagens de teste. O tempo é por imagem, em computador, usando só o processador.
