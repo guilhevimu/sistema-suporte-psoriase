@@ -1,3 +1,5 @@
+<img src="docs/capa.svg" width="100%" alt="Psoríase no celular: a rede roda no aparelho, sem servidor. Protótipo de pesquisa, não faz diagnóstico.">
+
 # Sistema de Suporte ao Diagnóstico de Psoríase
 
 Seis redes neurais comparadas para distinguir psoríase de outras condições de pele em fotografias, e um aplicativo Android que executa a escolhida no próprio aparelho, sem enviar a imagem.
